@@ -1,0 +1,2 @@
+# TypeScriptTutor
+Learning the typescript 
